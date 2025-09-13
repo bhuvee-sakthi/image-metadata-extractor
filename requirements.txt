@@ -1,0 +1,2 @@
+# Only Python package needed for reverse geocoding
+geopy>=2.3.0
